@@ -1,19 +1,7 @@
 ##Hacer un programa que lea o escriba un fichero según el valor de una variable “decision”:
 ##Si decision = 0, escribe en un fichero la ruta actual (os.getcwd()).
 ##Si decision = 1, lee el fichero y muestra por consola “La ruta actual es 
-import os
-decision = 0
 
-
-
-
-if decision == 0:
-    with open("fichero.txt","w")as f:
-        f.write(os.getcwd())
-elif decision == 1:
-    with open("ficheros.txt","r")as f:
-        datos = f.read()
-        print("La ruta actual es " + datos)
 
 #Crear una clase Mascota que tenga los siguientes elementos:
 #Atributos: nombre, año de nacimiento y dueño (None por defecto)
@@ -58,3 +46,10 @@ Mayor()
 
 #Crear una función que imprima la tabla de multiplicar de un número recibido como parámetro, 
 #e imprima cada multiplicación con el formato “<A> x <B> = <C>”.
+
+def tabla_multiplicar(n):
+
+    for i in range(1,11):
+        print(f"{n} = {n*i}")
+
+tabla_multiplicar(2)
