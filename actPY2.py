@@ -98,12 +98,12 @@
 
 def factorial(num):
     contador=1
-    fact=1
-
-    while contador<=num:
-        fact = fact * contador
+    facto=1
+    while contador<= num:
+        facto= facto * contador
         contador += 1
-    return fact
+    return facto
+
 print(factorial(4))
 
     
